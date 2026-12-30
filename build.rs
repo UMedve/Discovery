@@ -53,8 +53,7 @@ fn kicsomagolo(ki: &std::path::Path, ico: &std::path::Path) {
         .arg(&cel)
         .current_dir("kicsomagolo")
         .env("DISCOVERY_IKON", ico)
-        .env_remove("CARGO_ENCODED_RUSTFLAGS")
-        .env_remove("RUSTFLAGS")
+        // A CARGO_ENCODED_RUSTFLAGS öröklődik: ugyanazok a kapcsolók, mint a főprogramnál.
         .status()
         .unwrap();
     assert!(s.success(), "az önkicsomagoló nem fordult le");
