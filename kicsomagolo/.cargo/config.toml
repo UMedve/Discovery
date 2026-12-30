@@ -1,0 +1,3 @@
+# A címzett gépén ne kelljen hozzá külön Visual C++ könyvtár.
+[build]
+rustflags = ["-C", "target-feature=+crt-static"]

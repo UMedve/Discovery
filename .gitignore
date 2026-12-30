@@ -1,0 +1,8 @@
+# Fordítás
+target/
+
+# A kész program a Releases alá való
+*.exe
+
+# Saját beállítások: útvonalak, kedvencek
+Discovery.json
